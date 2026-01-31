@@ -1,29 +1,26 @@
-# Task Manager Web App
+# Task Manager – Setup Guide
 
-## Features
-- Create, update, delete tasks
-- REST API backend
-- MongoDB persistence
-- Responsive frontend
+This document explains how to set up and run the Task Manager application locally.
 
-## Tech Stack
-Node.js, Express, MongoDB, HTML, CSS, JS
+---
 
-## Setup
+## Prerequisites
 
-### Backend
-cd server
-npm install
-npm run dev
+Ensure the following are installed on your system:
 
-### Frontend
-Open client/index.html
+- **Node.js** (v16 or higher)  
+  https://nodejs.org/
+- **Git**  
+  https://git-scm.com/
+- **MongoDB Community Server**  
+  https://www.mongodb.com/try/download/community
 
-## API Routes
-GET /api/tasks
-POST /api/tasks
-PUT /api/tasks/:id
-DELETE /api/tasks/:id
+---
 
-## Bonus
-Ready for authentication, filters, deployment
+## Project Setup (Local)
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/task-manager.git
+cd task-manager
